@@ -1,8 +1,8 @@
 import photo from "../assets/hero-eye.webp";
 
 const desktopEdge = "M0 1 C.015 .395 .285 .075 1 0";
-const mobileTop = "M0 .472 C.268 .060 .683 -.085 1 .038";
-const mobileBottom = "C.805 .946 .288 1.128 0 .914";
+const mobileTop = "M0 .417 C.255 .068 .682 -.052 1 .056";
+const mobileBottom = "C.787 .956 .286 1.105 0 .901";
 
 export function HeroPhoto() {
   return (
@@ -13,7 +13,7 @@ export function HeroPhoto() {
             <path d={`${desktopEdge} V1Z`} />
           </clipPath>
           <clipPath id="photo-mobile" clipPathUnits="objectBoundingBox">
-            <path d={`${mobileTop} V.672 ${mobileBottom}Z`} />
+            <path d={`${mobileTop} V.711 ${mobileBottom}Z`} />
           </clipPath>
         </defs>
       </svg>

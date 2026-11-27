@@ -9,3 +9,5 @@ When implementing from a selected generated mock, treat that image as the source
 Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. Before a Sites handoff, run `npm run build` and `npm run test:sites`; the build must leave `dist/client/index.html`, `dist/server/index.js`, and `dist/.openai/hosting.json`.
 
 Use a small northeast arrow on both hero actions. Keep the graphite booking pill and the gallery link plain, without an underline, background, or border. Preserve the three-bar hamburger and the sage menu panel with its original typography. Use a full side entry on desktop and a short, soft entry on mobile.
+
+Keep the mobile wordmark near 88% of the viewport and let the main booking action fill the phone content width. Preserve the original SVG proportions and a single, offset contour along the upper photo edge.
