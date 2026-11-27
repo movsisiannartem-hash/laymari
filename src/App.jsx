@@ -1,4 +1,4 @@
-import logo from "../assets/laymari-logo.png";
+import logo from "../assets/laymari-logo.svg";
 import { HeroPhoto } from "./HeroPhoto.jsx";
 import { StudioMenu } from "./StudioMenu.jsx";
 import { BookingLink, WorkLink } from "./StudioLinks.jsx";
@@ -21,7 +21,7 @@ export function App() {
             <span>взгляда.</span>
           </h1>
           <div className="hero__actions">
-            <BookingLink />
+            <BookingLink showArrow />
             <WorkLink />
           </div>
         </div>

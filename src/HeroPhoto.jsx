@@ -24,8 +24,7 @@ export function HeroPhoto() {
         <path d={desktopEdge} vectorEffect="non-scaling-stroke" />
       </svg>
       <svg className="hero-photo__line hero-photo__line--mobile" viewBox="0 0 1 1" preserveAspectRatio="none" focusable="false">
-        <path d="M-.008 .453 C.275 .021 .700 -.093 1.008 .035" vectorEffect="non-scaling-stroke" />
-        <path d="M.273 .993 C.532 .991 .808 .891 1.008 .748" vectorEffect="non-scaling-stroke" />
+        <path d={mobileTop} vectorEffect="non-scaling-stroke" />
       </svg>
     </div>
   );

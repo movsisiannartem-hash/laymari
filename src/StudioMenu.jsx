@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import logo from "../assets/laymari-logo.png";
+import logo from "../assets/laymari-logo.svg";
 import menuIcon from "../assets/icons/menu-2.svg";
 import closeIcon from "../assets/icons/x.svg";
 import { BookingLink } from "./StudioLinks.jsx";
