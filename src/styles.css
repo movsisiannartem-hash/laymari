@@ -97,17 +97,19 @@ img { display: block; max-inline-size: 100%; }
 .hero-photo__definitions { position: absolute; }
 
 .hero-photo__mask {
+  --photo-inset: 7%;
   position: absolute;
   inset: 0;
   clip-path: url(#photo-desktop);
   container-type: size;
-  mask-image: linear-gradient(84deg, transparent 6%, rgb(0 0 0 / 21%) 10%, rgb(0 0 0 / 84%) 16%, #000 20%);
+  /* Keep the image boundary fully transparent throughout the arc. */
+  mask-image: linear-gradient(to right, transparent calc(var(--photo-inset) + 1px), rgb(0 0 0 / 21%) 11%, rgb(0 0 0 / 84%) 17%, #000 20%);
 }
 
 .hero-photo__mask img {
   position: absolute;
   inset: 29% 0 auto auto;
-  inline-size: max(93cqw, 150cqh);
+  inline-size: max(calc(100% - var(--photo-inset)), 150cqh);
   max-inline-size: none;
   block-size: auto;
   translate: 0 -29%;
